@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!--
+    «Критика чистого разума. Экспедиция» — остров чистого рассудка в океане иллюзии,
+    над ним роза ветров. Палитра 1a «Гравюра на тёплой бумаге» (design_handoff_kant):
+    бумага #f2e8d5, чернила #2b2118, киноварь #9c4a2f, маршрут #8a7455, туман #cbbda4.
+  -->
+  <defs>
+    <pattern id="waves" width="52" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 18 q13 -12 26 0 q13 12 26 0" fill="none" stroke="#8a7455" stroke-width="2.4" opacity="0.34"/>
+    </pattern>
+    <radialGradient id="fog" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cbbda4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#cbbda4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="#f2e8d5"/>
+  <rect width="512" height="512" fill="url(#waves)"/>
+
+  <!-- туман неоткрытого: правый нижний угол океана -->
+  <ellipse cx="404" cy="416" rx="150" ry="110" fill="url(#fog)"/>
+
+  <!-- остров рассудка -->
+  <path d="M104 268 C 148 214, 250 210, 306 250 C 356 286, 348 356, 296 382 C 232 414, 140 394, 112 348 C 90 312, 84 292, 104 268 Z"
+        fill="#f6efe0" stroke="#2b2118" stroke-width="7"/>
+  <!-- береговая штриховка -->
+  <path d="M126 286 C 170 246, 254 244, 300 276" fill="none" stroke="#8a7455" stroke-width="3" opacity="0.5"/>
+  <path d="M140 330 C 190 300, 262 302, 300 330" fill="none" stroke="#8a7455" stroke-width="3" opacity="0.38"/>
+
+  <!-- маршрут экспедиции: берег → крепость → океан -->
+  <path d="M150 344 L 196 306 L 254 288 L 316 322 L 372 380"
+        fill="none" stroke="#9c4a2f" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/>
+  <circle cx="150" cy="344" r="11" fill="#9c4a2f"/>
+  <circle cx="254" cy="288" r="13" fill="#f2e8d5" stroke="#9c4a2f" stroke-width="6"/>
+  <circle cx="372" cy="380" r="9" fill="none" stroke="#8a7455" stroke-width="4"/>
+
+  <!-- роза ветров -->
+  <g transform="translate(256 138)" stroke="#2b2118" fill="none">
+    <circle r="76" stroke-width="5" opacity="0.55"/>
+    <circle r="48" stroke-width="3.5" opacity="0.32"/>
+    <path d="M0 -92 L14 -18 L0 0 L-14 -18 Z" fill="#2b2118" stroke="none"/>
+    <path d="M0 92 L-14 18 L0 0 L14 18 Z" stroke-width="4.5" opacity="0.6"/>
+    <path d="M-92 0 L-18 -14 L0 0 L-18 14 Z" stroke-width="4.5" opacity="0.6"/>
+    <path d="M92 0 L18 14 L0 0 L18 -14 Z" stroke-width="4.5" opacity="0.6"/>
+  </g>
+
+  <!-- двойная рамка карты -->
+  <rect x="18" y="18" width="476" height="476" fill="none" stroke="#2b2118" stroke-width="6"/>
+  <rect x="34" y="34" width="444" height="444" fill="none" stroke="#2b2118" stroke-width="2.5" opacity="0.65"/>
+</svg>
